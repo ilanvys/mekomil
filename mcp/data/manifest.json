@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-13T12:16:46.552Z",
+ "generated": "2026-11-18T13:06:50.541Z",
  "org": "skills-il",
  "maxFileBytes": 262144,
  "repos": [
@@ -1257,6 +1257,33 @@
     "scripts/grade_sheet.py": 17453
    }
   },
+  "hebrew-kids-story-maker": {
+   "repo": "education",
+   "files": [
+    "SKILL.md",
+    "SKILL_HE.md",
+    "references/domain-checklist.md",
+    "references/illustration-guide.md",
+    "references/niqqud-routes.md",
+    "references/reading-stages.md",
+    "references/storybook-template.md",
+    "scripts/build_prompts.py",
+    "scripts/make_storybook.py",
+    "scripts/niqqud_tools.py"
+   ],
+   "bytes": {
+    "SKILL.md": 31610,
+    "SKILL_HE.md": 41369,
+    "references/domain-checklist.md": 20858,
+    "references/illustration-guide.md": 5338,
+    "references/niqqud-routes.md": 7810,
+    "references/reading-stages.md": 6226,
+    "references/storybook-template.md": 5818,
+    "scripts/build_prompts.py": 6419,
+    "scripts/make_storybook.py": 13610,
+    "scripts/niqqud_tools.py": 30015
+   }
+  },
   "israeli-academic-scholarships": {
    "repo": "education",
    "files": [
@@ -2282,6 +2309,29 @@
     "references/health-basket-and-hmo-coverage.md": 12558,
     "references/ngos-and-support-services.md": 15030,
     "references/sherum-committee-preparation.md": 6905
+   }
+  },
+  "israeli-parenting-companion": {
+   "repo": "health-services",
+   "files": [
+    "SKILL.md",
+    "SKILL_HE.md",
+    "references/developmental-referral-signs.md",
+    "references/domain-checklist.md",
+    "references/red-flags.md",
+    "references/visit-guide.md",
+    "scripts/build_calendar.py",
+    "scripts/test_build_calendar.py"
+   ],
+   "bytes": {
+    "SKILL.md": 31235,
+    "SKILL_HE.md": 44331,
+    "references/developmental-referral-signs.md": 4022,
+    "references/domain-checklist.md": 24070,
+    "references/red-flags.md": 6879,
+    "references/visit-guide.md": 11689,
+    "scripts/build_calendar.py": 56004,
+    "scripts/test_build_calendar.py": 10617
    }
   },
   "israeli-workout-coach": {

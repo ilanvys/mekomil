@@ -8,8 +8,8 @@ Then read only those files. Never read them all.
 - **government-services** (31) — ביטוח לאומי, מילואים, טפסים ממשלתיים, ארנונה, תחבורה ציבורית, מכרזים, בחירות, נזקי מלחמה ופיצוי לעסק, רשות מקומית, סטטיסטיקה רשמית, מרשם תרופות
 - **legal-tech** (21) — זכויות עובדים, חוזים, צוואה וירושה, קנסות ודוחות, שכירות, תביעות קטנות, תמ"א 38, פינוי-בינוי והתחדשות עירונית, שיפוצים, הסכם פרילנסר
 - **accounting** (15) — הנהלת חשבונות, דוחות שנתיים, ספרי חשבונות, שכר, רואה חשבון, חשבונית ירוקה, Green Invoice ו-Morning API
-- **health-services** (11) — קופת חולים, תרופות, בית מרקחת, זכויות רפואיות, טיפול בקשישים, בריאות הנפש, אונקולוגיה, צליאק, מטפל סיעודי
-- **education** (8) — לימודים, בגרות, מלגות, גן ילדים, אוניברסיטה, הכנה לראיון
+- **health-services** (12) — קופת חולים, תרופות, בית מרקחת, זכויות רפואיות, טיפול בקשישים, בריאות הנפש, אונקולוגיה, צליאק, מטפל סיעודי
+- **education** (9) — לימודים, בגרות, מלגות, גן ילדים, אוניברסיטה, הכנה לראיון
 - **travel** (5) — טיולים בארץ ובחו"ל, טיסות, ויזה, חופשה
 - **food-and-dining** (3) — מסעדות, כשרות, הזמנת מקום, אוכל, משלוחים
 - **localization** (14) — עברית ו-RTL, תרגום, נגישות אתרים, טיפוגרפיה, עיצוב ממשק, חיפוש דירה, תכנון חתונה, לוח שנה עברי
@@ -20,5 +20,5 @@ Then read only those files. Never read them all.
 - **courses** (6) — קורסים ומדריכים מודרכים - פנסיה, מילואים, עלייה, שנת פרילנס ראשונה
 
 Flags: `-` instructions only · `Sc` port the logic and compute · `Si` extract the contract, make the real call · `Sx` needs auth or writes, out of reach here.
-Generated from github.com/skills-il — 225 skills.
+Generated from github.com/skills-il — 227 skills.
 Descriptions: Copyright (c) 2026 Skills IL (Yootech), MIT License. See THIRD_PARTY_NOTICES.md.

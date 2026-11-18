@@ -1,6 +1,6 @@
 # health-services
 
-11 skills. Load a selected skill with `get_skill` before applying it.
+12 skills. Load a selected skill with `get_skill` before applying it.
 Descriptions are the authors' own, unedited -- including the "Do NOT use for" clauses,
 which are load-bearing: they are how you tell near-misses apart.
 Descriptions: Copyright (c) 2026 Skills IL (Yootech), MIT License. See THIRD_PARTY_NOTICES.md.
@@ -34,6 +34,9 @@ Plan meals and make dietary decisions based on Israeli Ministry of Health guidel
 
 ## israeli-oncology-navigator  `-`
 Not medical or legal advice. Bureaucracy navigator for cancer patients and caregivers in Israel. Covers Bituach Leumi (disability, 4-rate שר"מ table 50/112/188/235%, pediatric ילד נכה, Section 9(5) tax exemption, arnona, vocational rehabilitation, occupational-cancer track, appeal windows of 60 days for נכות כללית and 90 days for שר"מ); the 2026 health basket (drugs, exceptions committee, severe-illness co-pay exemption, dental funding, surgery wait-time and Form 17, hereditary-cancer genetic testing, home chemo, medical cannabis, travel reimbursement, hospital parking exemption, post-surgical rehab); supplementary tiers; palliative care; fertility preservation; family caregiver sick days; cancer-type NGOs; experimental, off-label and treatment-abroad pathways. Use when a patient or caregiver needs to understand entitlements, file applications, or appeal a refusal. Do NOT use for medical diagnosis, treatment decisions, drug dosing, or non-Israeli healthcare systems.
+
+## israeli-parenting-companion  `Sc`
+Not medical advice and not a diagnosis. For Israeli parents of children 0 to 18. From the child's birth date it builds a personal calendar (.ics plus printable checklist) of Tipat Halav (tipat chalav) visits, the Ministry of Health routine and school vaccine schedule, and developmental checkpoints, with what to ask at each visit. Applies the 2025 birth-cohort change, the 6-week visit, RSV by birth month and preterm rules, routes missed vaccines and olim records to the nurse, answers sleep, feeding and solids questions, sends red flags to a doctor or MDA 101. Use when a parent asks for a vaccination calendar (luach chisunim), when a vaccine is due, what happens at a visit, or what the nurse checks at a given age. Do NOT use for daycare or gan (israeli-childcare-navigator), kupah rights (israeli-hmo-navigator), pregnancy (israeli-fertility-guide), food allergy (israeli-food-allergy-navigator) or meal plans (israeli-nutrition-planner).
 
 ## israeli-workout-coach  `Sc`
 Not medical advice, physiotherapy, or dietetic therapy. Hebrew-first personal-training coach that remembers your program and history across sessions. Onboards any split (PPL, upper-lower, full-body, or custom) into an editable profile, then works as five roles: next-workout coach with a home variant, free-Hebrew-text logger, nutrition framer that hands specifics to israeli-nutrition-planner, analyst that trends estimated 1RM, volume, run pace and RPE creep to catch plateaus and overtraining, and controlled routine-breaker. Use when the user says "מה האימון שלי היום", "תרשום לי את האימון", "בנץ' 4 על 80", "תראה לי התקדמות", "פלאטו", "next workout", "log my workout", or "am I overtraining". Includes Israeli-summer heat rules, a health screen, and a disordered-eating guardrail. Do NOT use for clinical rehab, medical dietary therapy, meal planning, or as a substitute for a certified trainer or a licensed physiotherapist or dietitian.
