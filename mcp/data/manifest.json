@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-18T13:06:50.541Z",
+ "generated": "2026-11-23T14:43:46.691Z",
  "org": "skills-il",
  "maxFileBytes": 262144,
  "repos": [
@@ -1211,16 +1211,18 @@
     "SKILL_HE.md",
     "references/domain-checklist.md",
     "references/listing-and-pricing.md",
+    "references/payment-law.md",
     "references/scam-playbook.md",
     "scripts/scam_score.py"
    ],
    "bytes": {
-    "SKILL.md": 23500,
-    "SKILL_HE.md": 30722,
-    "references/domain-checklist.md": 6820,
-    "references/listing-and-pricing.md": 4115,
-    "references/scam-playbook.md": 7429,
-    "scripts/scam_score.py": 4432
+    "SKILL.md": 31577,
+    "SKILL_HE.md": 41365,
+    "references/domain-checklist.md": 7813,
+    "references/listing-and-pricing.md": 3954,
+    "references/payment-law.md": 6293,
+    "references/scam-playbook.md": 8292,
+    "scripts/scam_score.py": 6038
    }
   },
   "zapier-israeli-integrations": {
@@ -1291,16 +1293,18 @@
     "SKILL_HE.md",
     "references/domain-checklist.md",
     "references/profile-questionnaire.md",
+    "references/reservist-benefits.md",
     "references/scholarship-table.md",
     "scripts/match_scholarships.py"
    ],
    "bytes": {
-    "SKILL.md": 32005,
-    "SKILL_HE.md": 42151,
-    "references/domain-checklist.md": 25389,
-    "references/profile-questionnaire.md": 2857,
-    "references/scholarship-table.md": 7608,
-    "scripts/match_scholarships.py": 22195
+    "SKILL.md": 34826,
+    "SKILL_HE.md": 46120,
+    "references/domain-checklist.md": 25348,
+    "references/profile-questionnaire.md": 3488,
+    "references/reservist-benefits.md": 5655,
+    "references/scholarship-table.md": 8762,
+    "scripts/match_scholarships.py": 22011
    }
   },
   "israeli-bagrut-psychometric": {
@@ -1597,20 +1601,14 @@
    "files": [
     "SKILL.md",
     "SKILL_HE.md",
-    "references/calculator-walkthrough.md",
-    "references/claimant-paths.md",
     "references/domain-checklist.md",
-    "references/red-track-yishuvim.md",
-    "scripts/calc_grant.py"
+    "references/red-track-yishuvim.md"
    ],
    "bytes": {
-    "SKILL.md": 34866,
-    "SKILL_HE.md": 45291,
-    "references/calculator-walkthrough.md": 6041,
-    "references/claimant-paths.md": 3609,
-    "references/domain-checklist.md": 21750,
-    "references/red-track-yishuvim.md": 6389,
-    "scripts/calc_grant.py": 16367
+    "SKILL.md": 19516,
+    "SKILL_HE.md": 25430,
+    "references/domain-checklist.md": 506,
+    "references/red-track-yishuvim.md": 1424
    }
   },
   "israeli-company-lookup": {
@@ -1623,11 +1621,11 @@
     "scripts/search_company.py"
    ],
    "bytes": {
-    "SKILL.md": 13913,
-    "SKILL_HE.md": 16089,
-    "references/domain-checklist.md": 4679,
-    "references/entity-types.md": 2380,
-    "scripts/search_company.py": 6895
+    "SKILL.md": 21886,
+    "SKILL_HE.md": 26209,
+    "references/domain-checklist.md": 4367,
+    "references/entity-types.md": 2254,
+    "scripts/search_company.py": 6192
    }
   },
   "israeli-digital-nomad-navigator": {
@@ -1789,14 +1787,16 @@
    "files": [
     "SKILL.md",
     "SKILL_HE.md",
+    "references/lottery-and-reservist-rules.md",
     "references/rmi-system-guide.md",
     "scripts/search_tenders.py"
    ],
    "bytes": {
-    "SKILL.md": 23955,
-    "SKILL_HE.md": 29688,
-    "references/rmi-system-guide.md": 4565,
-    "scripts/search_tenders.py": 6752
+    "SKILL.md": 31826,
+    "SKILL_HE.md": 40634,
+    "references/lottery-and-reservist-rules.md": 9746,
+    "references/rmi-system-guide.md": 5450,
+    "scripts/search_tenders.py": 7247
    }
   },
   "israeli-lone-soldier-rights": {
@@ -1842,17 +1842,17 @@
     "scripts/extract_frames.py"
    ],
    "bytes": {
-    "SKILL.md": 28175,
-    "SKILL_HE.md": 37823,
+    "SKILL.md": 34064,
+    "SKILL_HE.md": 46296,
     "references/artifact-checklist.md": 3913,
-    "references/domain-checklist.md": 11040,
-    "references/israeli-context.md": 11406,
-    "references/provenance.md": 6400,
-    "references/source-tracing.md": 8493,
-    "references/verdict-report-template.md": 1990,
-    "scripts/check_provenance.py": 4335,
-    "scripts/dump_metadata.py": 4829,
-    "scripts/extract_frames.py": 2796
+    "references/domain-checklist.md": 12367,
+    "references/israeli-context.md": 13625,
+    "references/provenance.md": 8759,
+    "references/source-tracing.md": 11201,
+    "references/verdict-report-template.md": 3923,
+    "scripts/check_provenance.py": 5818,
+    "scripts/dump_metadata.py": 6312,
+    "scripts/extract_frames.py": 4296
    }
   },
   "israeli-miluim-manager": {
@@ -1902,14 +1902,16 @@
    "files": [
     "SKILL.md",
     "SKILL_HE.md",
+    "references/domain-checklist.md",
     "references/operators-and-gtfs.md",
     "scripts/check_transit.py"
    ],
    "bytes": {
-    "SKILL.md": 19269,
-    "SKILL_HE.md": 25809,
-    "references/operators-and-gtfs.md": 1834,
-    "scripts/check_transit.py": 9038
+    "SKILL.md": 27540,
+    "SKILL_HE.md": 36973,
+    "references/domain-checklist.md": 1881,
+    "references/operators-and-gtfs.md": 2724,
+    "scripts/check_transit.py": 10543
    }
   },
   "israeli-real-estate": {
@@ -2005,10 +2007,10 @@
     "scripts/fetch_cbs_data.py"
    ],
    "bytes": {
-    "SKILL.md": 18729,
-    "SKILL_HE.md": 24106,
-    "references/cbs-data-guide.md": 3196,
-    "scripts/fetch_cbs_data.py": 10756
+    "SKILL.md": 18284,
+    "SKILL_HE.md": 23684,
+    "references/cbs-data-guide.md": 3479,
+    "scripts/fetch_cbs_data.py": 8875
    }
   },
   "israeli-survivor-benefits-navigator": {
@@ -3207,11 +3209,11 @@
     "scripts/market-sizing.py"
    ],
    "bytes": {
-    "SKILL.md": 23873,
-    "SKILL_HE.md": 31006,
-    "references/domain-checklist.md": 10287,
-    "references/segments.md": 4240,
-    "scripts/market-sizing.py": 3737
+    "SKILL.md": 33266,
+    "SKILL_HE.md": 44421,
+    "references/domain-checklist.md": 12339,
+    "references/segments.md": 4740,
+    "scripts/market-sizing.py": 3979
    }
   },
   "israeli-paid-ads": {
@@ -3467,8 +3469,8 @@
     "scripts/shelter_finder.py"
    ],
    "bytes": {
-    "SKILL.md": 32546,
-    "SKILL_HE.md": 41024,
+    "SKILL.md": 32454,
+    "SKILL_HE.md": 41071,
     "references/alert-response-guide.md": 7842,
     "references/shelter-preparation-checklist.md": 1788,
     "references/shelter-types-comparison.md": 7000,
@@ -4007,15 +4009,17 @@
    "files": [
     "SKILL.md",
     "SKILL_HE.md",
+    "references/cost-comparison-example.md",
     "references/domain-checklist.md",
     "references/gateway-matrix.md",
     "scripts/compare_gateways.py"
    ],
    "bytes": {
-    "SKILL.md": 34190,
-    "SKILL_HE.md": 41657,
+    "SKILL.md": 33008,
+    "SKILL_HE.md": 40651,
+    "references/cost-comparison-example.md": 2456,
     "references/domain-checklist.md": 6605,
-    "references/gateway-matrix.md": 14116,
+    "references/gateway-matrix.md": 15754,
     "scripts/compare_gateways.py": 15393
    }
   },
