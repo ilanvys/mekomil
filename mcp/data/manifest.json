@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-23T14:43:46.691Z",
+ "generated": "2026-11-24T14:54:37.409Z",
  "org": "skills-il",
  "maxFileBytes": 262144,
  "repos": [
@@ -1242,6 +1242,35 @@
     "references/zapier-platform-notes.md": 25637
    }
   },
+  "hebrew-classroom-worksheet-maker": {
+   "repo": "education",
+   "files": [
+    "SKILL.md",
+    "SKILL_HE.md",
+    "references/grade-rules.md",
+    "references/manual-route.md",
+    "references/niqqud-routes.md",
+    "references/rights-and-privacy.md",
+    "references/worksheet-format.md",
+    "scripts/build_worksheet.py",
+    "scripts/check_worksheet.py",
+    "scripts/pictures.py",
+    "scripts/worksheet_lib.py"
+   ],
+   "bytes": {
+    "SKILL.md": 21561,
+    "SKILL_HE.md": 28434,
+    "references/grade-rules.md": 11984,
+    "references/manual-route.md": 2255,
+    "references/niqqud-routes.md": 2076,
+    "references/rights-and-privacy.md": 5745,
+    "references/worksheet-format.md": 8002,
+    "scripts/build_worksheet.py": 15312,
+    "scripts/check_worksheet.py": 31817,
+    "scripts/pictures.py": 2059,
+    "scripts/worksheet_lib.py": 15122
+   }
+  },
   "hebrew-exam-grader": {
    "repo": "education",
    "files": [
@@ -1283,6 +1312,35 @@
     "references/storybook-template.md": 5818,
     "scripts/build_prompts.py": 6419,
     "scripts/make_storybook.py": 13610,
+    "scripts/niqqud_tools.py": 30015
+   }
+  },
+  "hebrew-treasure-hunt-maker": {
+   "repo": "education",
+   "files": [
+    "SKILL.md",
+    "SKILL_HE.md",
+    "references/calendar-shabbat.md",
+    "references/hunt-schema.md",
+    "references/manual-route.md",
+    "references/niqqud-routes.md",
+    "references/reading-stages.md",
+    "references/safety-rules.md",
+    "scripts/build_kit.py",
+    "scripts/check_hunt.py",
+    "scripts/niqqud_tools.py"
+   ],
+   "bytes": {
+    "SKILL.md": 25977,
+    "SKILL_HE.md": 34898,
+    "references/calendar-shabbat.md": 4161,
+    "references/hunt-schema.md": 4883,
+    "references/manual-route.md": 4977,
+    "references/niqqud-routes.md": 3070,
+    "references/reading-stages.md": 3921,
+    "references/safety-rules.md": 11319,
+    "scripts/build_kit.py": 22824,
+    "scripts/check_hunt.py": 53245,
     "scripts/niqqud_tools.py": 30015
    }
   },
