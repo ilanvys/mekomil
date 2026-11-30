@@ -1,6 +1,6 @@
 # government-services
 
-31 skills. Load a selected skill with `get_skill` before applying it.
+32 skills. Load a selected skill with `get_skill` before applying it.
 Descriptions are the authors' own, unedited -- including the "Do NOT use for" clauses,
 which are load-bearing: they are how you tell near-misses apart.
 Descriptions: Copyright (c) 2026 Skills IL (Yootech), MIT License. See THIRD_PARTY_NOTICES.md.
@@ -97,3 +97,6 @@ General information only. Not legal advice and not a vehicle appraisal. Manage v
 
 ## israeli-war-damage-claims  `-`
 Guide users through filing DIRECT property damage claims from rocket attacks and hostilities in Israel (Iron Swords and Shaagat HaAri 2026): documenting damage, filing with the Tax Authority Compensation Fund, home contents insurance, assessor visits, appeals. Use when user asks about physical property damage from war, rockets, missiles, 'nezek yashir', 'mas rechush', 'keren pitzuim', war damage claim, damaged apartment, broken windows from blast, or compensation for hostility damage. Covers fast track (up to NIS 30,000), regular track, optional contents insurance, and appeals (va'adot erar). Do NOT use for indirect/economic business damage like turnover decline or wage grants (use israeli-business-war-compensation), employee unpaid-leave dmei avtala (use israeli-unemployment-benefits-navigator), personal injury (israeli-bituach-leumi), ordinary road-accident car damage (private insurance), or general home insurance (israeli-insurance-comparator).
+
+## used-car-ad-checker  `Si`
+Not a vehicle appraisal. Checks a used-car ad against Ministry of Transport open data by licence plate, then writes a mismatch report: each seller claim (year, km, yad / hand, colour, fuel, accident-free, private, test validity) next to the registry record and what the gap means for a buyer, plus open safety recalls, scrapped, inactive or personal-import status, questions for the seller and a checklist for the inspection garage (machon bdika). Use when the user pastes a Yad2, Facebook or WhatsApp car ad with a plate number and asks whether the ad matches the record, or says "bdikat rechev lifnei kniya" or "check this car ad". Catches km below the last test reading and company or lease history in a private ad. Gives no price, value or verdict on the car. Do NOT use for tests, renewals, ownership transfer or liens (use israeli-vehicle-manager) or for writing a listing to sell an item (use yad2-second-hand-trader).

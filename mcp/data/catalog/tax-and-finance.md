@@ -1,6 +1,6 @@
 # tax-and-finance
 
-45 skills. Load a selected skill with `get_skill` before applying it.
+46 skills. Load a selected skill with `get_skill` before applying it.
 Descriptions are the authors' own, unedited -- including the "Do NOT use for" clauses,
 which are load-bearing: they are how you tell near-misses apart.
 Descriptions: Copyright (c) 2026 Skills IL (Yootech), MIT License. See THIRD_PARTY_NOTICES.md.
@@ -16,6 +16,9 @@ Not tax or accounting advice. Integrate Cardcom payment processing and Israeli i
 
 ## dual-listed-arbitrage  `Sc`
 Detect price gaps between TASE and US listings of the same dual-listed company (NICE, Teva, Elbit, Tower, Palo Alto Networks, and about 30 registered pairs), converting via the Bank of Israel representative rate and flagging gaps above a threshold. Use when the user asks to compare a dual-listed stock's Tel Aviv vs NASDAQ/NYSE price, spot cross-listing arbitrage, or understand a premium/discount between exchanges. Provides per-pair gap %, trading-hours-overlap confidence, and currency-adjusted comparison. Do NOT use for single-market analysis (use tase-stock-analysis).
+
+## electricity-supplier-plan-picker  `Sc`
+An estimate only. Ranks every current Israeli household electricity-supplier plan (Super Power, Cellcom Energy, Partner Power, Bezeq energy, HOT energy, Amisragas, Pazgas) on the user's own 15-minute smart-meter export (CSV) from the IEC personal area, and checks IEC's voluntary time-of-use tariff against them. A bundled script validates the file (gaps, duplicates, daylight saving, solar feed-in, extra meters), profiles the usage by hour, applies each discount to the regulated kWh rate only, and reports the estimated saving in ILS per plan, the hours that drive it, a monthly breakdown and how to switch. Use when the user asks which supplier or plan (night, day, fixed) saves them most, says ספק חשמל, מסלול לילה, תעו"ז or איזה מסלול חשמל משתלם לי, or attaches the meter file. An estimate on past usage, not a promise. Do NOT use for water, cellular or arnona comparisons (use israeli-utility-rates-comparator), solar ROI, or business tariffs.
 
 ## grow-payment-gateway  `-`
 Integrate Grow by Meshulam payment gateway into Israeli applications -- covers payment pages (iframe/redirect/SDK), tokenization, recurring billing, payment links, refunds, invoices, webhooks, and 3DS authentication via the Grow Light API. Use when user asks to accept payments via Grow or Meshulam, set up "slikat ashrai" with Grow, create payment links (drishat tashlum), handle recurring charges (hora'ot keva) via Grow tokens, process refunds or Bit cancellations, integrate Grow webhooks, or mentions "Grow", "Meshulam", "grow-il", "meshulam.co.il", Grow payment page, or Grow API. Prevents costly integration mistakes by guiding correct FormData request format, server-side-only restrictions, and the mandatory approveTransaction step that many developers miss. Do NOT use for Cardcom integration (use cardcom-payment-gateway), Tranzila integration (use tranzila-payment-gateway), general payment orchestration across multiple gateways (use israeli-payment-orchestrator), or non-payment queries.

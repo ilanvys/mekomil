@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-24T14:54:37.409Z",
+ "generated": "2026-11-30T15:32:08.786Z",
  "org": "skills-il",
  "maxFileBytes": 262144,
  "repos": [
@@ -448,8 +448,8 @@
     "scripts/validate_phone.py"
    ],
    "bytes": {
-    "SKILL.md": 28601,
-    "SKILL_HE.md": 36931,
+    "SKILL.md": 29565,
+    "SKILL_HE.md": 38172,
     "references/domain-checklist.md": 3416,
     "scripts/send_sms.py": 19371,
     "scripts/validate_phone.py": 7447
@@ -2149,6 +2149,25 @@
     "references/domain-checklist.md": 6007
    }
   },
+  "used-car-ad-checker": {
+   "repo": "government-services",
+   "files": [
+    "SKILL.md",
+    "SKILL_HE.md",
+    "references/datasets.md",
+    "references/domain-checklist.md",
+    "references/paste-route.md",
+    "scripts/check_car.py"
+   ],
+   "bytes": {
+    "SKILL.md": 23734,
+    "SKILL_HE.md": 32143,
+    "references/datasets.md": 5830,
+    "references/domain-checklist.md": 4326,
+    "references/paste-route.md": 2027,
+    "scripts/check_car.py": 38806
+   }
+  },
   "foreign-caregiver-payroll": {
    "repo": "health-services",
    "files": [
@@ -2909,7 +2928,7 @@
     "scripts/generate_doc.py"
    ],
    "bytes": {
-    "SKILL.md": 29960,
+    "SKILL.md": 30362,
     "SKILL_HE.md": 36685,
     "references/domain-checklist.md": 4116,
     "references/hebrew-fonts.md": 3519,
@@ -2944,7 +2963,7 @@
     "scripts/preprocess_hebrew.py"
    ],
    "bytes": {
-    "SKILL.md": 16127,
+    "SKILL.md": 16348,
     "SKILL_HE.md": 19334,
     "references/model-comparison.md": 6836,
     "scripts/preprocess_hebrew.py": 8363
@@ -2982,7 +3001,7 @@
     "references/domain-checklist.md"
    ],
    "bytes": {
-    "SKILL.md": 22511,
+    "SKILL.md": 22856,
     "SKILL_HE.md": 29263,
     "references/css-logical-properties.md": 3030,
     "references/domain-checklist.md": 4439
@@ -3656,6 +3675,21 @@
     "scripts/viz.py": 14154
    }
   },
+  "electricity-supplier-plan-picker": {
+   "repo": "tax-and-finance",
+   "files": [
+    "SKILL.md",
+    "SKILL_HE.md",
+    "references/domain-checklist.md",
+    "scripts/plan_picker.py"
+   ],
+   "bytes": {
+    "SKILL.md": 17584,
+    "SKILL_HE.md": 23303,
+    "references/domain-checklist.md": 5188,
+    "scripts/plan_picker.py": 41641
+   }
+  },
   "grow-payment-gateway": {
    "repo": "tax-and-finance",
    "files": [
@@ -3847,7 +3881,7 @@
     "scripts/rank_codes.py"
    ],
    "bytes": {
-    "SKILL.md": 22312,
+    "SKILL.md": 22888,
     "SKILL_HE.md": 30301,
     "references/domain-checklist.md": 5916,
     "references/source-map.md": 5094,
