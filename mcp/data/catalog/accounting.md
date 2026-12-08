@@ -1,6 +1,6 @@
 # accounting
 
-15 skills. Load a selected skill with `get_skill` before applying it.
+16 skills. Load a selected skill with `get_skill` before applying it.
 Descriptions are the authors' own, unedited -- including the "Do NOT use for" clauses,
 which are load-bearing: they are how you tell near-misses apart.
 Descriptions: Copyright (c) 2026 Skills IL (Yootech), MIT License. See THIRD_PARTY_NOTICES.md.
@@ -37,6 +37,9 @@ AI-powered categorization of business expenses into Israeli tax-deductible categ
 
 ## israeli-financial-reports  `-`
 Generate Israeli-standard financial reports including profit and loss (Doch Revach VeHefsed), balance sheet (Maazan), trial balance (Maazan Bochein), and cash flow statements. Supports bilingual Hebrew/English output with NIS formatting, VAT summary reports for bi-monthly and monthly filing, year-end annual report preparation, and comparison periods. Works with Osek Patur, Osek Murshe, and Chevra (company) business types. Reflects the Israeli accounting-standards regime where full IFRS is mandatory only for public companies while private companies may use Israeli GAAP or IFRS for SMEs. Use when you need to produce financial statements, tax-related summaries, or periodic reports for Israeli businesses. Exports to PDF, Excel, and CSV formats. Do NOT use for tax filing submissions, payroll processing, or bank reconciliation workflows.
+
+## israeli-first-employee-hiring-kit  `Sc`
+Not tax advice. Hiring documents are drafts for the employer to check. Walks an Israeli business owner (osek murshe, osek patur or a small company) through hiring a FIRST employee in order, the Tax Authority deductions file and the automatic Bituach Leumi file, Form 101, the notice of employment terms, pension enrolment (waiting period, default fund), and the first payslip. A calculator gives monthly employer cost on your numbers (travel, BL, pension, havraa) and a 12-month report and deposit calendar. Use when someone says 'I am hiring my first employee' or 'what will an employee really cost me'. Do NOT use for a full contract or the Section 14 choice (israeli-employment-contracts), net pay or existing staff's payroll (israeli-payroll-calculator), hours records (israeli-attendance-wage-checker), firing (israeli-employee-termination-pack), employee-side questions, freelancers or contractors, recruiting or household staff.
 
 ## israeli-healthcare-payroll  `Sc`
 Explains and sanity-checks the salary of Israeli public-healthcare-sector workers (nurses / achim ve'achayot, allied-health / miktzo'ot habriut such as physiotherapists, occupational therapists, dietitians, and speech clinicians, hospital pharmacists, and doctors / rofim), which is set by public-sector collective agreements, not private-sector negotiation. Use when a user asks how a healthcare payslip is built: which wage grade (dirug) applies, the base combined-salary cell (grade daraga by seniority vetek), healthcare tosafot like the nurses' tosefet achayot or the allied-health training supplement, shift and on-call pay (mishmarot, kononut, toranut), and how gross becomes net. Do NOT use for standard private-sector gross-to-net payroll (use israeli-payroll-calculator), teachers' pay (use israeli-teacher-payroll), or private home caregivers (use foreign-caregiver-payroll).

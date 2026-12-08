@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T15:32:08.786Z",
+ "generated": "2026-12-08T15:32:36.699Z",
  "org": "skills-il",
  "maxFileBytes": 262144,
  "repos": [
@@ -230,6 +230,25 @@
     "SKILL.md": 24710,
     "SKILL_HE.md": 30849,
     "references/domain-checklist.md": 7211
+   }
+  },
+  "israeli-first-employee-hiring-kit": {
+   "repo": "accounting",
+   "files": [
+    "SKILL.md",
+    "SKILL_HE.md",
+    "references/domain-checklist.md",
+    "references/employer-cost.md",
+    "references/special-cases.md",
+    "scripts/hiring_kit.py"
+   ],
+   "bytes": {
+    "SKILL.md": 30946,
+    "SKILL_HE.md": 41258,
+    "references/domain-checklist.md": 10664,
+    "references/employer-cost.md": 6866,
+    "references/special-cases.md": 4959,
+    "scripts/hiring_kit.py": 41456
    }
   },
   "israeli-healthcare-payroll": {
@@ -2529,6 +2548,31 @@
     "scripts/izun_mashabim.py": 15214
    }
   },
+  "israeli-employee-termination-pack": {
+   "repo": "legal-tech",
+   "files": [
+    "SKILL.md",
+    "SKILL_HE.md",
+    "references/document-templates.md",
+    "references/domain-checklist.md",
+    "references/protected-status.md",
+    "scripts/examples/edge_hourly_partial_s14.json",
+    "scripts/examples/edge_protected_pregnancy.json",
+    "scripts/examples/worked_example.json",
+    "scripts/termination_calc.py"
+   ],
+   "bytes": {
+    "SKILL.md": 30135,
+    "SKILL_HE.md": 39980,
+    "references/document-templates.md": 14030,
+    "references/domain-checklist.md": 11431,
+    "references/protected-status.md": 8378,
+    "scripts/examples/edge_hourly_partial_s14.json": 508,
+    "scripts/examples/edge_protected_pregnancy.json": 523,
+    "scripts/examples/worked_example.json": 621,
+    "scripts/termination_calc.py": 41609
+   }
+  },
   "israeli-employment-contract-reviewer": {
    "repo": "legal-tech",
    "files": [
@@ -2674,6 +2718,25 @@
     "references/forms-and-clocks.md": 8336,
     "references/verified-facts.md": 22086,
     "scripts/deadlines.py": 8769
+   }
+  },
+  "israeli-insurance-claim-denial-challenger": {
+   "repo": "legal-tech",
+   "files": [
+    "SKILL.md",
+    "SKILL_HE.md",
+    "references/domain-checklist.md",
+    "references/home-water-claims.md",
+    "references/letter-templates.md",
+    "scripts/claim_deadlines.py"
+   ],
+   "bytes": {
+    "SKILL.md": 33527,
+    "SKILL_HE.md": 43934,
+    "references/domain-checklist.md": 16532,
+    "references/home-water-claims.md": 9037,
+    "references/letter-templates.md": 10760,
+    "scripts/claim_deadlines.py": 45548
    }
   },
   "israeli-patent-guide": {
@@ -4010,6 +4073,21 @@
     "references/utility-portals.md": 4375
    }
   },
+  "israeli-home-sale-purchase-tax-planner": {
+   "repo": "tax-and-finance",
+   "files": [
+    "SKILL.md",
+    "SKILL_HE.md",
+    "references/domain-checklist.md",
+    "scripts/home_deal_planner.py"
+   ],
+   "bytes": {
+    "SKILL.md": 30234,
+    "SKILL_HE.md": 37717,
+    "references/domain-checklist.md": 8321,
+    "scripts/home_deal_planner.py": 59507
+   }
+  },
   "israeli-hon-declaration-preparer": {
    "repo": "tax-and-finance",
    "files": [
@@ -4178,6 +4256,25 @@
     "references/comparables-routes.md": 10010,
     "references/domain-checklist.md": 10710,
     "scripts/comparables.py": 19084
+   }
+  },
+  "israeli-self-employed-annual-return-builder": {
+   "repo": "tax-and-finance",
+   "files": [
+    "SKILL.md",
+    "SKILL_HE.md",
+    "references/domain-checklist.md",
+    "references/expenses-intake.md",
+    "references/micro-business.md",
+    "scripts/annual_return.py"
+   ],
+   "bytes": {
+    "SKILL.md": 30764,
+    "SKILL_HE.md": 40488,
+    "references/domain-checklist.md": 15589,
+    "references/expenses-intake.md": 2971,
+    "references/micro-business.md": 3991,
+    "scripts/annual_return.py": 76866
    }
   },
   "israeli-short-term-rental-host": {
