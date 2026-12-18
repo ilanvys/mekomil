@@ -1,6 +1,6 @@
 # tax-and-finance
 
-48 skills. Load a selected skill with `get_skill` before applying it.
+49 skills. Load a selected skill with `get_skill` before applying it.
 Descriptions are the authors' own, unedited -- including the "Do NOT use for" clauses,
 which are load-bearing: they are how you tell near-misses apart.
 Descriptions: Copyright (c) 2026 Skills IL (Yootech), MIT License. See THIRD_PARTY_NOTICES.md.
@@ -82,6 +82,9 @@ Not insurance or pension advice and not insurance or pension marketing. Audits t
 
 ## israeli-mortgage-comparator  `-`
 Compare mortgage tracks (maslulei mashkanta) across Israeli banks, calculate monthly payments for mixed-track portfolios, and understand Bank of Israel Directive 329 limits including LTV ceilings, the payment-to-income prohibition, and the cap on the variable-rate share. Use when a user needs to evaluate mortgage offers from different banks, calculate refinancing savings, or understand how Prime rate changes affect their payments. Covers Leumi, Hapoalim, Discount, Mizrachi-Tefahot, FIBI, Mercantile, and Yahav. Do NOT use for commercial real estate loans, business credit lines, or non-Israeli mortgage products.
+
+## israeli-osek-opening-kit  `Sc`
+Not tax advice and not a filed return. Takes a new Israeli freelancer's or small business owner's own answers (activity, expected turnover, client mix, salary, start date, premises, equipment) and returns a registration pack: whether osek murshe is mandatory, and both paths when it is not, an ordered checklist for VAT, income tax and Bituach Leumi with the channel and documents for each, a pre-filled details sheet, and a dated first-year deadline calendar exported as .ics. Applies the current ceiling, the barred list and the full-year rule. Use when someone is about to start working independently: lifto'ach tik osek, osek patur or osek murshe, open a business file. Do NOT use for running an existing business (israeli-freelancer-ops), the annual return (israeli-self-employed-annual-return-builder), filing VAT reports (israeli-vat-reporting), general tax-form questions (israeli-tax-returns), or opening a company.
 
 ## israeli-payment-orchestrator  `Sc`
 Orchestrate Israeli payment gateways (Cardcom, Tranzila, PayMe, Meshulam, iCredit, Pelecard) with unified routing, fallback, and installments (tashlumim). Use when user asks about multi-gateway payment integration, "slikat kartisim", "tashlumim", payment routing, Shva network, BOI payment-services regulation, gateway comparison, or building a payment abstraction layer for Israeli merchants. Provides unified API patterns, installment handling, Shva clearing rules, and regulatory compliance. Do NOT use for single gateway setup (use cardcom-payment-gateway or tranzila-payment-gateway instead).

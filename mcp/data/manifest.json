@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T15:32:36.699Z",
+ "generated": "2026-12-18T10:36:07.010Z",
  "org": "skills-il",
  "maxFileBytes": 262144,
  "repos": [
@@ -4172,6 +4172,29 @@
     "references/directive-329-special-cases.md": 1271,
     "references/domain-checklist.md": 8433,
     "references/offer-comparison-and-fees.md": 8357
+   }
+  },
+  "israeli-osek-opening-kit": {
+   "repo": "tax-and-finance",
+   "files": [
+    "SKILL.md",
+    "SKILL_HE.md",
+    "references/barred-professions.md",
+    "references/details-sheet-fields.md",
+    "references/domain-checklist.md",
+    "references/first-year-obligations.md",
+    "references/worked-examples.md",
+    "scripts/osek_plan.py"
+   ],
+   "bytes": {
+    "SKILL.md": 32155,
+    "SKILL_HE.md": 44080,
+    "references/barred-professions.md": 8370,
+    "references/details-sheet-fields.md": 3005,
+    "references/domain-checklist.md": 15914,
+    "references/first-year-obligations.md": 10371,
+    "references/worked-examples.md": 3927,
+    "scripts/osek_plan.py": 119551
    }
   },
   "israeli-payment-orchestrator": {
