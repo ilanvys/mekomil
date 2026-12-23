@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T11:40:32.456Z",
+ "generated": "2026-12-23T11:31:25.037Z",
  "org": "skills-il",
  "maxFileBytes": 262144,
  "repos": [
@@ -205,13 +205,13 @@
     "scripts/validate_invoice.py"
    ],
    "bytes": {
-    "SKILL.md": 19175,
-    "SKILL_HE.md": 23829,
-    "references/compliance-timeline.md": 3632,
-    "references/domain-checklist.md": 6231,
-    "references/invoice-types.md": 2923,
-    "references/shaam-api-reference.md": 5831,
-    "scripts/validate_invoice.py": 14747
+    "SKILL.md": 24763,
+    "SKILL_HE.md": 31066,
+    "references/compliance-timeline.md": 4601,
+    "references/domain-checklist.md": 7402,
+    "references/invoice-types.md": 3092,
+    "references/shaam-api-reference.md": 8956,
+    "scripts/validate_invoice.py": 20871
    }
   },
   "israeli-expense-categorizer": {
@@ -784,25 +784,25 @@
     "scripts/test/contrast-report.regression.mjs"
    ],
    "bytes": {
-    "SKILL.md": 37518,
-    "SKILL_HE.md": 38631,
-    "references/audio-reactive.md": 3040,
-    "references/captions.md": 7105,
-    "references/css-patterns.md": 8294,
-    "references/domain-checklist.md": 23729,
-    "references/dynamic-techniques.md": 6853,
-    "references/hebrew-rtl.md": 16182,
-    "references/layout-before-animation.md": 2979,
-    "references/motion-principles.md": 3877,
-    "references/transcript-guide.md": 8321,
-    "references/transitions.md": 11676,
-    "references/transitions/catalog.md": 6763,
+    "SKILL.md": 37338,
+    "SKILL_HE.md": 39203,
+    "references/audio-reactive.md": 3065,
+    "references/captions.md": 7444,
+    "references/css-patterns.md": 8383,
+    "references/domain-checklist.md": 23500,
+    "references/dynamic-techniques.md": 7112,
+    "references/hebrew-rtl.md": 20070,
+    "references/layout-before-animation.md": 3752,
+    "references/motion-principles.md": 3961,
+    "references/transcript-guide.md": 8079,
+    "references/transitions.md": 11739,
+    "references/transitions/catalog.md": 6773,
     "references/transitions/css-3d.md": 421,
-    "references/transitions/css-blur.md": 1784,
+    "references/transitions/css-blur.md": 1811,
     "references/transitions/css-cover.md": 1448,
     "references/transitions/css-destruction.md": 4439,
-    "references/transitions/css-dissolve.md": 2453,
-    "references/transitions/css-distortion.md": 1800,
+    "references/transitions/css-dissolve.md": 2480,
+    "references/transitions/css-distortion.md": 1820,
     "references/transitions/css-grid.md": 367,
     "references/transitions/css-light.md": 2376,
     "references/transitions/css-mechanical.md": 1613,
@@ -810,13 +810,13 @@
     "references/transitions/css-push.md": 1240,
     "references/transitions/css-radial.md": 1060,
     "references/transitions/css-scale.md": 715,
-    "references/tts.md": 2839,
-    "references/typography.md": 11226,
+    "references/tts.md": 2816,
+    "references/typography.md": 11174,
     "scripts/animation-map-sampling.mjs": 1400,
-    "scripts/animation-map.mjs": 23532,
-    "scripts/contrast-report.mjs": 26697,
-    "scripts/package-loader.mjs": 10921,
-    "scripts/test/contrast-report.regression.mjs": 5106
+    "scripts/animation-map.mjs": 23664,
+    "scripts/contrast-report.mjs": 26829,
+    "scripts/package-loader.mjs": 11053,
+    "scripts/test/contrast-report.regression.mjs": 5059
    }
   },
   "idf-date-converter": {
@@ -2860,13 +2860,13 @@
     "scripts/compliance_checklist.py"
    ],
    "bytes": {
-    "SKILL.md": 31618,
-    "SKILL_HE.md": 37557,
-    "references/domain-checklist.md": 4504,
-    "references/mandatory-declarations.md": 5619,
-    "references/tender-types.md": 4915,
-    "references/threshold-conditions.md": 3092,
-    "scripts/compliance_checklist.py": 3846
+    "SKILL.md": 33805,
+    "SKILL_HE.md": 42149,
+    "references/domain-checklist.md": 4738,
+    "references/mandatory-declarations.md": 5973,
+    "references/tender-types.md": 4964,
+    "references/threshold-conditions.md": 3107,
+    "scripts/compliance_checklist.py": 5212
    }
   },
   "israeli-urban-renewal-owner-guide": {
@@ -2880,12 +2880,12 @@
     "scripts/majority_threshold.py"
    ],
    "bytes": {
-    "SKILL.md": 19083,
-    "SKILL_HE.md": 24041,
-    "references/domain-checklist.md": 22040,
-    "references/owner-protections.md": 27062,
-    "references/tracks-and-majorities.md": 12020,
-    "scripts/majority_threshold.py": 10457
+    "SKILL.md": 20334,
+    "SKILL_HE.md": 25795,
+    "references/domain-checklist.md": 22854,
+    "references/owner-protections.md": 31688,
+    "references/tracks-and-majorities.md": 14722,
+    "scripts/majority_threshold.py": 12344
    }
   },
   "israeli-wills-inheritance": {
