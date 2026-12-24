@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T11:31:25.037Z",
+ "generated": "2026-12-24T11:32:32.357Z",
  "org": "skills-il",
  "maxFileBytes": 262144,
  "repos": [
@@ -18,6 +18,7 @@
   "localization",
   "marketing-growth",
   "osek-patur-income-log",
+  "price-quote-tracker",
   "security-compliance",
   "tax-and-finance",
   "travel"
@@ -38,6 +39,7 @@
   "localization": "master",
   "marketing-growth": "master",
   "osek-patur-income-log": "main",
+  "price-quote-tracker": "main",
   "security-compliance": "master",
   "tax-and-finance": "master",
   "travel": "master"
@@ -1057,12 +1059,12 @@
     "scripts/xray_client.py"
    ],
    "bytes": {
-    "SKILL.md": 27214,
-    "SKILL_HE.md": 31490,
-    "references/api-reference.md": 5994,
-    "references/domain-checklist.md": 7855,
-    "scripts/artifactory_client.py": 19155,
-    "scripts/xray_client.py": 21172
+    "SKILL.md": 29544,
+    "SKILL_HE.md": 34621,
+    "references/api-reference.md": 6375,
+    "references/domain-checklist.md": 7832,
+    "scripts/artifactory_client.py": 20834,
+    "scripts/xray_client.py": 22962
    }
   },
   "make-com-israeli-automations": {
@@ -1404,13 +1406,13 @@
     "scripts/bagrut-calculator.py"
    ],
    "bytes": {
-    "SKILL.md": 33571,
-    "SKILL_HE.md": 45104,
-    "references/bagrut-subjects-and-units.md": 6693,
-    "references/domain-checklist.md": 11396,
-    "references/nite-tests-and-procedures.md": 5103,
-    "references/university-admission-guide.md": 17531,
-    "scripts/bagrut-calculator.py": 17275
+    "SKILL.md": 33669,
+    "SKILL_HE.md": 48370,
+    "references/bagrut-subjects-and-units.md": 7684,
+    "references/domain-checklist.md": 12114,
+    "references/nite-tests-and-procedures.md": 5313,
+    "references/university-admission-guide.md": 24081,
+    "scripts/bagrut-calculator.py": 19092
    }
   },
   "israeli-childcare-navigator": {
@@ -2683,11 +2685,11 @@
     "scripts/build_agreement.py"
    ],
    "bytes": {
-    "SKILL.md": 27576,
-    "SKILL_HE.md": 34195,
-    "references/domain-checklist.md": 10649,
-    "references/legal-reference.md": 20904,
-    "scripts/build_agreement.py": 23474
+    "SKILL.md": 33894,
+    "SKILL_HE.md": 43022,
+    "references/domain-checklist.md": 11751,
+    "references/legal-reference.md": 26587,
+    "scripts/build_agreement.py": 31221
    }
   },
   "israeli-home-defect-report": {
@@ -2860,12 +2862,12 @@
     "scripts/compliance_checklist.py"
    ],
    "bytes": {
-    "SKILL.md": 33805,
-    "SKILL_HE.md": 42149,
-    "references/domain-checklist.md": 4738,
+    "SKILL.md": 33891,
+    "SKILL_HE.md": 42691,
+    "references/domain-checklist.md": 4928,
     "references/mandatory-declarations.md": 5973,
     "references/tender-types.md": 4964,
-    "references/threshold-conditions.md": 3107,
+    "references/threshold-conditions.md": 3428,
     "scripts/compliance_checklist.py": 5212
    }
   },
@@ -2880,12 +2882,12 @@
     "scripts/majority_threshold.py"
    ],
    "bytes": {
-    "SKILL.md": 20334,
-    "SKILL_HE.md": 25795,
-    "references/domain-checklist.md": 22854,
-    "references/owner-protections.md": 31688,
-    "references/tracks-and-majorities.md": 14722,
-    "scripts/majority_threshold.py": 12344
+    "SKILL.md": 22432,
+    "SKILL_HE.md": 28711,
+    "references/domain-checklist.md": 24317,
+    "references/owner-protections.md": 33758,
+    "references/tracks-and-majorities.md": 17039,
+    "scripts/majority_threshold.py": 12696
    }
   },
   "israeli-wills-inheritance": {
