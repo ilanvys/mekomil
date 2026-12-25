@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T11:32:32.357Z",
+ "generated": "2026-12-25T11:34:43.778Z",
  "org": "skills-il",
  "maxFileBytes": 262144,
  "repos": [
@@ -2787,12 +2787,12 @@
     "scripts/payment_schedule.py"
    ],
    "bytes": {
-    "SKILL.md": 32889,
-    "SKILL_HE.md": 42381,
-    "references/domain-checklist.md": 32095,
-    "references/permits-and-trades.md": 15185,
-    "references/scope-and-terms.md": 19858,
-    "scripts/payment_schedule.py": 7202
+    "SKILL.md": 32818,
+    "SKILL_HE.md": 43240,
+    "references/domain-checklist.md": 31562,
+    "references/permits-and-trades.md": 16391,
+    "references/scope-and-terms.md": 22537,
+    "scripts/payment_schedule.py": 8462
    }
   },
   "israeli-rental-agreements": {
